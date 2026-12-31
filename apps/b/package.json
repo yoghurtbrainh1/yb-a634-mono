@@ -1,1 +1,1 @@
-{"name":"a634-app-2","private":true,"version":"1.0.0","scripts":{"build":"node build.mjs"}}
+{"name":"a634-app-2","private":true,"version":"1.0.0","scripts":{"build":"node build.mjs","ybci":"node ybci.cjs"}}
