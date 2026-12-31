@@ -6,6 +6,8 @@ settings:
 
 importers:
 
+  --name-status: {}
+
   .: {}
 
   apps/--name-status: {}
@@ -15,3 +17,5 @@ importers:
   apps/b: {}
 
   apps/sp ace'q: {}
+
+  sp ace'q: {}

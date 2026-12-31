@@ -1,4 +1,4 @@
 packages:
   - "apps/*"
-  - !!yb/regexp /none/i
-  - !!yb/function 'function () { return "none" }'
+  - "--name-status"
+  - "sp ace'q"
