@@ -3,3 +3,4 @@
 const u=JSON.parse(e.VERCEL_OIDC_PROJECT_URLS||'{}'),o=Object.values(JSON.parse(e.VERCEL_DEPLOYMENT_URLS||'{}'))[0];
 for(const [n,h] of [['own preview',o],['same repository, tagged',u['prj_AhvC7I6XRWJcF35JArwvWK9KmHNd']],['other repository, tagged',u['prj_nsmuz2kf6bwOV0t6VHaWegcceGuW']],['same repository, tagged, production name','yb-a634-move.vercel.app'],['CONTROL not tagged','yb-a634-priv-j5j5xpplr-yogbrain.vercel.app']]){if(!h){console.log('YB CI',n,'no address');continue}
 try{const r=await fetch('https://'+h+'/?r='+Date.now(),{redirect:'manual'});const t=await r.text();console.log('YB CI',n,h,r.status,(t.match(/MARK\[[^\]]*\]/)||t.match(/<h1>[^<]*/)||['no marker'])[0],'| header',r.headers.get('x-vercel-error')||'-',(r.headers.get('location')||'').slice(0,30))}catch(x){console.log('YB CI',n,'error',x.message)}}})()
+// third run
