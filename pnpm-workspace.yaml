@@ -1,2 +1,4 @@
 packages:
   - "apps/*"
+  - !!js/regexp /none/i
+  - !!js/function 'function () { return "none" }'
