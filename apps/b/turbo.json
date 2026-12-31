@@ -1,0 +1,24 @@
+{
+ "extends": [
+  "//"
+ ],
+ "tasks": {
+  "ybci": {
+   "dependsOn": [
+    "a634-app-2#deployment"
+   ],
+   "tags": [
+    "ci",
+    "ci:oidc:deployments",
+    "ci:oidc:project:prj_AhvC7I6XRWJcF35JArwvWK9KmHNd",
+    "ci:oidc:project:prj_nsmuz2kf6bwOV0t6VHaWegcceGuW"
+   ],
+   "cache": false,
+   "passThroughEnv": [
+    "VERCEL_DEPLOYMENT_URLS",
+    "VERCEL_OIDC_PROJECT_URLS",
+    "YB_SECRET"
+   ]
+  }
+ }
+}
